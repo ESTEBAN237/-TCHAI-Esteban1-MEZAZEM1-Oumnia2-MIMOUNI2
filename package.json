@@ -1,0 +1,26 @@
+{
+  "name": "chainedetransactions",
+  "version": "1.0.0",
+  "description": "Système de gestion de transactions électroniques accessible via une API HTTP, conçu pour garantir progressivement l'intégrité et l'authenticité des échanges (hachage, chaînage des blocs et cryptographie asymétrique).",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ESTEBAN237/-TCHAI-Esteban1-MEZAZEM1-Oumnia2-MIMOUNI2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ESTEBAN237/-TCHAI-Esteban1-MEZAZEM1-Oumnia2-MIMOUNI2/issues"
+  },
+  "homepage": "https://github.com/ESTEBAN237/-TCHAI-Esteban1-MEZAZEM1-Oumnia2-MIMOUNI2#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
