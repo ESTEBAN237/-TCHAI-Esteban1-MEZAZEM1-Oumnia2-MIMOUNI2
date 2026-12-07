@@ -27,3 +27,11 @@ npm install
 
 # Lancer le serveur (par défaut sur le port 3000)
 node index.js
+```
+## Tests et scénarios d'attaque
+
+### Exercice 4 : Falsification d'un montant (Tchaî v1)
+* **Script :** `tests/attaque_ex4.js`
+* **Principe de l'attaque :** Le script ouvre directement le fichier `data/transactions.json` sans passer par l'API HTTP, modifie le champ `a` (montant) de la première transaction enregistrée (passage de `50` à `5000`), puis sauvegarde le fichier.
+* **Résultat observé :** Lors d'un appel ultérieur à `GET /transactions` ou `GET /solde/Bob`, le serveur renvoie le montant falsifié et recalcule les soldes sur la base de cette donnée corrompue sans détecter l'altération.
+* **Vulnérabilité mise en évidence :** Tchaî v1 ne dispose d'aucun mécanisme d'intégrité permettant de vérifier qu'une transaction n'a pas été modifiée après son enregistrement.
